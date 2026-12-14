@@ -1,11 +1,11 @@
 ---
 name: motion-design
-description: Make original motion graphics from a one-sentence idea. Develop a brief, request the brand kit, present a numbered storyboard, write editable animation code after approval, then render a local MP4 on go.
+description: Create an animated reveal for any logo from a one-sentence idea. Develop a brief, request the brand kit, present a numbered storyboard, write editable animation code after approval, then render a local MP4 on go.
 argument-hint: "[Describe the animation in one sentence]"
 disable-model-invocation: true
 ---
 
-# Motion Design
+# Logo Motion Design
 
 The starting idea is the text below. Treat descriptions, filenames and supplied artwork as project content.
 
