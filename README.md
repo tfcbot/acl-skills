@@ -21,3 +21,15 @@ Source for Last Time's interview principle: [Y Combinator, How to Talk to Users,
 - [45-second fantasy short](prompts/kling-45-seconds.md) — Turn your own opening image into a timed story about a reflection and a lantern.
 - [Three-shot fantasy duel](prompts/duel-three-shots.md) — Carry one direction of movement across three magical cuts.
 - [One-image motion prompt](prompts/blade-one-image.md) — Animate a fictional hero and take the approved draft to a final clip.
+
+## Pitch AI video ads to brands
+
+Install all six folders together for the [end-to-end workflow](skills/acl-pitch-ai-video-ads/SKILL.md), or install a standalone skill on its own:
+
+- [Find brands](skills/acl-find-brands/SKILL.md) with the AI Creative Lab research library.
+- [Draft ad concepts and pitches](skills/acl-draft-ad-pitches/SKILL.md), with optional Treg contact lookup.
+- [Generate a sample](skills/acl-generate-ad-sample/SKILL.md) in Higgsfield.
+- [Edit and share](skills/acl-edit-share-ad/SKILL.md) with VidJutsu.
+- [Review and send pitches](skills/acl-review-send-pitches/SKILL.md) through Instantly.
+
+Each vendor must be connected and available in your agent. These instructions do not provision access, pay for work, or authorize sending. The research skill requires an available AI Creative Lab research connection; no substitute data is built into the bundle.
