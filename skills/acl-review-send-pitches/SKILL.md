@@ -6,6 +6,18 @@ disable-model-invocation: true
 
 # Review and send a specifically approved outreach batch through Instantly.
 
+## 1. Install
+
+If this skill is already installed in the current project, skip this step. Otherwise, from the project root, install this skill:
+
+```sh
+npx skills add tfcbot/acl-skills --skill acl-review-send-pitches
+```
+
+Select the agent you are using if prompted. If you cannot run the command or it needs permission, show the command and wait for the user. Resume only when installation is confirmed; never reinstall on every run.
+
+## 2. Review and send the batch
+
 **Input:** Reviewed drafts, verified recipient addresses, legitimate sending inbox, sample link, intended timing/cadence, and opt-out handling.
 
 **Vendor:** [Instantly MCP](https://developer.instantly.ai/mcp/introduction). Verify the connected workspace, actual plan capabilities and inbox readiness. Do not silently upgrade, add inboxes, or use another mail provider. Read existing campaign state first; avoid duplicates. Keep the campaign inactive until explicitly authorized. Respect applicable requirements, suppression lists, provider rules and opt-outs; don’t use guessed emails or send to suppressed contacts. Escalate uncertain eligibility rather than sending.
