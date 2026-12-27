@@ -1,14 +1,26 @@
 ---
 name: acl-pitch-ai-video-ads
-description: Use when a Claude or Codex user wants to start pitching AI video ads to brands from one prompt.
+description: Find brands, draft pitches, produce one sample ad, and prepare an approved first outreach batch.
 disable-model-invocation: true
 ---
 
 # Run the complete brand research, sample ad, and pitch workflow.
 
+## 1. Install
+
+If this skill and its five dependencies are already installed in the current project, skip this step. Otherwise, from the project root, install these six skills together:
+
+```sh
+npx skills add tfcbot/acl-skills --skill acl-find-brands --skill acl-draft-ad-pitches --skill acl-generate-ad-sample --skill acl-edit-share-ad --skill acl-review-send-pitches --skill acl-pitch-ai-video-ads
+```
+
+Select the agent you are using if prompted. If you cannot run the command or it needs permission, show the command and wait for the user. Resume only when installation is confirmed; never reinstall on every run.
+
+## 2. Run the workflow
+
 **Input:** The buyer's niche and optional estimated monthly revenue bounds. Ask one compact question and allow “any revenue.” Default to up to five brands.
 
-Load the installed sibling skills below in order and follow their inputs, outputs, vendor restrictions and approval gates. Install the bundle together from the same revision. If a dependency is missing, identify it and stop at that step; don't substitute a vendor or paste secrets. Resume from verified completed stages; do not rerun a paid action or send without checking its status.
+Load the installed sibling skills below in order and follow their inputs, outputs, vendor restrictions and approval gates. If a dependency is missing, identify it and stop at that step; don't substitute a vendor or paste secrets. Resume from verified completed stages; do not rerun a paid action or send without checking its status.
 
 1. [acl-find-brands](../acl-find-brands/SKILL.md): Get sourced matches through AI Creative Lab, with authorized connection and any approved research spend.
 2. [acl-draft-ad-pitches](../acl-draft-ad-pitches/SKILL.md): Draft one concept and email per brand. Use Treg for contact research only if needed and approved. Show drafts; ask which single sample the buyer wants made first.
