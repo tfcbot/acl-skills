@@ -6,6 +6,18 @@ disable-model-invocation: true
 
 # Edit the approved sample in VidJutsu and prepare an authorized share link.
 
+## 1. Install
+
+If this skill is already installed in the current project, skip this step. Otherwise, from the project root, install this skill:
+
+```sh
+npx skills add tfcbot/acl-skills --skill acl-edit-share-ad
+```
+
+Select the agent you are using if prompted. If you cannot run the command or it needs permission, show the command and wait for the user. Resume only when installation is confirmed; never reinstall on every run.
+
+## 2. Edit and share the sample
+
 **Input:** Approved footage, project or new sample name, edits, format, authorized audience, and spend cap.
 
 **Vendor:** VidJutsu via the user's connected tools or official project API. Use [VidJutsu](https://app.vidjutsu.ai/) for account setup if required. Discover the actual available capabilities; do not invent an endpoint or render with another editor when blocked. Keep the source footage intact.
