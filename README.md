@@ -24,7 +24,9 @@ Source for Last Time's interview principle: [Y Combinator, How to Talk to Users,
 
 ## Pitch AI video ads to brands
 
-Install all six folders together for the [end-to-end workflow](skills/acl-pitch-ai-video-ads/SKILL.md), or install a standalone skill on its own:
+Start with Step 1 in the [end-to-end skill](skills/acl-pitch-ai-video-ads/SKILL.md) to install the full bundle, or use Step 1 in any standalone skill to install only that skill. To review the unmerged PR, check out its branch locally and replace `tfcbot/acl-skills` with `.` in the install command. Run it from that checkout for review.
+
+Standalone skills:
 
 - [Find brands](skills/acl-find-brands/SKILL.md) with the AI Creative Lab research library.
 - [Draft ad concepts and pitches](skills/acl-draft-ad-pitches/SKILL.md), with optional Treg contact lookup.
