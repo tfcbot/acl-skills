@@ -4,30 +4,34 @@ description: Find brands, draft pitches, produce one sample ad, and prepare an a
 disable-model-invocation: true
 ---
 
-# Run the complete brand research, sample ad, and pitch workflow.
+# Pitch AI video ads to brands
 
 ## 1. Install
 
-If this skill and its five dependencies are already installed in the current project, skip this step. Otherwise, from the project root, install these six skills together:
+If this skill and its five dependencies are installed in this project, continue to Step 2. Otherwise, install the bundle from the project root. For an unmerged draft, replace `tfcbot/acl-skills` with the absolute path to the draft checkout.
 
 ```sh
 npx skills add tfcbot/acl-skills --skill acl-find-brands --skill acl-draft-ad-pitches --skill acl-generate-ad-sample --skill acl-edit-share-ad --skill acl-review-send-pitches --skill acl-pitch-ai-video-ads
 ```
 
-Select the agent you are using if prompted. If you cannot run the command or it needs permission, show the command and wait for the user. Resume only when installation is confirmed; never reinstall on every run.
+Choose the current agent if prompted. If blocked, show the command and wait for permission or confirmation of installation.
 
-## 2. Run the workflow
+## 2. Choose the starting point
 
-**Input:** The buyer's niche and optional estimated monthly revenue bounds. Ask one compact question and allow “any revenue.” Default to up to five brands.
+For discovery, ask one compact question for missing details about the product or niche, optional geography and estimated monthly revenue range with currency (or “any”), whether to inspect ads and where to stop. Default to up to five Shopify brands and drafts for review.
 
-Load the installed sibling skills below in order and follow their inputs, outputs, vendor restrictions and approval gates. If a dependency is missing, identify it and stop at that step; don't substitute a vendor or paste secrets. Resume from verified completed stages; do not rerun a paid action or send without checking its status.
+**Quick path** — Run one focused search, pick the strongest sourced match and draft a concept and pitch. Stop for review. If the buyer already has a product page or confirmed facts, skip discovery. With missing access, limited quota or no matches, explain the gap and offer the same product-only route. Ask for evidence if needed.
 
-1. [acl-find-brands](../acl-find-brands/SKILL.md): Get sourced matches through AI Creative Lab, with authorized connection and any approved research spend.
-2. [acl-draft-ad-pitches](../acl-draft-ad-pitches/SKILL.md): Draft one concept and email per brand. Use Treg for contact research only if needed and approved. Show drafts; ask which single sample the buyer wants made first.
-3. [acl-generate-ad-sample](../acl-generate-ad-sample/SKILL.md): Generate in Higgsfield only after review and credit approval.
-4. [acl-edit-share-ad](../acl-edit-share-ad/SKILL.md): Edit in VidJutsu only after payment/approval; review the sample and approve link access.
-5. [acl-review-send-pitches](../acl-review-send-pitches/SKILL.md): Prepare Instantly and confirm sender, recipients, exact copy and schedule before authorizing a first send. One brand-specific sample does not belong in other brands' pitches.
+## 3. Run the requested stages
 
-The pasted entry prompt never itself authorizes account creation, startup costs, tool charges, share links, or message sends. Report which stages finished, which are blocked, actual vendor receipts and the next decision. No promises of paid clients, sales or automated ongoing outreach.
+Read each relevant installed skill in order and follow its checks. Resume from verified work. If a dependency is missing, identify it and pause that stage. Never substitute providers or request secrets in chat. Check the status of previous jobs and sends before retrying.
 
-Starter invocation after installing the bundle: “Use acl-pitch-ai-video-ads. My niche is [niche], and my estimated monthly revenue range is [range or any]. Start with research and drafts. Pause before any paid calls, rendering, sharing, or sending.”
+1. [Find brands](../acl-find-brands/SKILL.md) through the buyer’s authenticated Undercart MCP. Convert monthly USD filters to annual estimates. Report shortfalls. For actual ads, check selected stores and keep verified store ads, competitor paid examples and viral organic posts distinct. Label gaps clearly.
+2. [Draft concepts and pitches](../acl-draft-ad-pitches/SKILL.md) for the selected brands. Use Treg only for approved research or contact lookup. Show drafts for review. If production is requested, confirm which single sample to make first.
+3. [Generate one sample](../acl-generate-ad-sample/SKILL.md) in Higgsfield after script, asset, render and credit approval. Never fetch or reproduce copyrighted music at any stage.
+4. [Edit and share](../acl-edit-share-ad/SKILL.md) in VidJutsu after payment approval. Review the export and get explicit approval for link access before creating it.
+5. [Review and send](../acl-review-send-pitches/SKILL.md) through Instantly only after approval of the exact sender, recipients, copy, brand-specific link and timing. Never reuse one brand’s sample for another.
+
+Keep vendor names and research notes internal. Never host or redistribute raw vendor data. Installation and a starter prompt grant no approval for account creation, spend, sharing, sending or client delivery. Quote costs and get approval before spending. Require separate explicit approval of the final version, destination and recipient before any client delivery.
+
+Report completed stages, blockers, confirmed costs and the next decision. Never promise sales or clients.

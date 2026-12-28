@@ -4,24 +4,26 @@ description: Use when the user has an approved script and wants footage for a pr
 disable-model-invocation: true
 ---
 
-# Generate one approved AI video ad sample in Higgsfield.
+# Generate one approved sample ad
 
 ## 1. Install
 
-If this skill is already installed in the current project, skip this step. Otherwise, from the project root, install this skill:
+If this skill is installed in this project, continue to Step 2. Otherwise, install this skill from the project root. For an unmerged draft, replace `tfcbot/acl-skills` with the absolute path to the draft checkout.
 
 ```sh
 npx skills add tfcbot/acl-skills --skill acl-generate-ad-sample
 ```
 
-Select the agent you are using if prompted. If you cannot run the command or it needs permission, show the command and wait for the user. Resume only when installation is confirmed; never reinstall on every run.
+Choose the current agent if prompted. If blocked, show the command and wait for permission or confirmation of installation.
 
-## 2. Generate the sample
+## 2. Review one sample
 
-**Input:** Chosen brand, approved script/shot list, authorized reference assets, requested model and settings, and budget ceiling.
+Confirm the selected brand, approved script and shot list, authorized assets, model, settings and budget ceiling. Use the buyer’s [Higgsfield integration](https://higgsfield.ai/creator-hub/help-center/integrations/how-do-i-connect-higgsfield-to-ai-agent). Check the available models, controls, credits and account requirements. Keep credentials out of chat.
 
-**Vendor:** [Higgsfield’s official agent integration](https://higgsfield.ai/creator-hub/help-center/integrations/how-do-i-connect-higgsfield-to-ai-agent). Discover the live tools, model availability, credit estimate and any signup requirement. Use rights-cleared assets. Don’t represent a spec sample as commissioned or approved by the brand.
+Use original, rights-cleared materials. Keep third-party ad media and raw vendor data out of uploads. Use silence or authorized original audio. Never fetch or reproduce copyrighted music, even in reference clips or muted tracks. Identify the sample as speculative and keep tool names out of the creative.
 
-Show shot list, model, duration, format, audio and maximum total credits including any planned retries/upscales. Wait for explicit approval before spending. A request to revise a script is not approval to render. Don’t switch models or exceed the cap. If the approved model or settings aren’t supported, report the blocker and stop.
+## 3. Approve cost and generate
 
-**Output:** Job reference and state, approved shot list, actual generated assets once complete, and observed credits if available. Don’t call a queued job a clip; verify playback before handing it to editing.
+Show the shot list, uploads, model, duration, format, audio, available credits if known and maximum total charge including planned retries and upscales. Wait for explicit approval of the render and spend before uploading or running it. A script revision grants no render permission. Stop if pricing is unclear or the approved settings are unavailable. Get fresh approval for changes or additional spend.
+
+Check existing jobs before retrying. Report the job reference, state, approved shot list and observed credit use. Verify playback and audio before handing completed assets to editing. Keep queued jobs marked as pending. Do not share or deliver the sample.

@@ -4,24 +4,26 @@ description: Use when approved footage is ready to edit and review for a prospec
 disable-model-invocation: true
 ---
 
-# Edit the approved sample in VidJutsu and prepare an authorized share link.
+# Edit the sample and prepare a review link
 
 ## 1. Install
 
-If this skill is already installed in the current project, skip this step. Otherwise, from the project root, install this skill:
+If this skill is installed in this project, continue to Step 2. Otherwise, install this skill from the project root. For an unmerged draft, replace `tfcbot/acl-skills` with the absolute path to the draft checkout.
 
 ```sh
 npx skills add tfcbot/acl-skills --skill acl-edit-share-ad
 ```
 
-Select the agent you are using if prompted. If you cannot run the command or it needs permission, show the command and wait for the user. Resume only when installation is confirmed; never reinstall on every run.
+Choose the current agent if prompted. If blocked, show the command and wait for permission or confirmation of installation.
 
-## 2. Edit and share the sample
+## 2. Approve the edit
 
-**Input:** Approved footage, project or new sample name, edits, format, authorized audience, and spend cap.
+Confirm the approved footage, project or sample name, edits, output format, audience and spend cap. Use the buyer’s connected [VidJutsu](https://app.vidjutsu.ai/) tools or official project API. Check the available controls and price. If blocked, report what is missing. Never ask for credentials in chat or switch editors.
 
-**Vendor:** VidJutsu via the user's connected tools or official project API. Use [VidJutsu](https://app.vidjutsu.ai/) for account setup if required. Discover the actual available capabilities; do not invent an endpoint or render with another editor when blocked. Keep the source footage intact.
+Keep the source intact. Use approved assets and silence or authorized original audio. Never fetch or reproduce copyrighted music, including muted or embedded tracks. Exclude vendor records and third-party ad media. Show the edit plan and maximum charge. Wait for explicit payment and edit approval before the first edit. Stop on unknown cost. Never top up or exceed the approved scope without fresh approval.
 
-Summarize the edits and price. Require explicit payment/spend approval before the first edit starts; no free editing compute, implicit top-ups, or additional spend without approval. Verify the exported sample plays, matches the requested format and version, and contains no unintended watermark, graphic, or missing audio. Get approval for intended link access before generating a share link. Check what the link exposes and verify it opens for the intended audience; don’t send it to prospects from this skill.
+## 3. Review before sharing
 
-**Output:** Reviewed project/version, verified client view link or exact access blocker, and actual cost/status if available.
+Check the export for playback, correct version, format and audio, unintended graphics, watermarks or exposed project data. Show the result privately to the buyer. Get explicit approval of the version, intended viewers and link permissions before creating a share link. Verify that the audience can open only the intended sample. Report an access blocker if you cannot confirm this.
+
+Return the project, version, verified view link or blocker and actual cost if known. Link approval covers link creation only. Stop before sending to a prospect or delivering to a client.

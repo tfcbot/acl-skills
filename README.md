@@ -24,14 +24,14 @@ Source for Last Time's interview principle: [Y Combinator, How to Talk to Users,
 
 ## Pitch AI video ads to brands
 
-Start with Step 1 in the [end-to-end skill](skills/acl-pitch-ai-video-ads/SKILL.md) to install the full bundle, or use Step 1 in any standalone skill to install only that skill. To review the unmerged PR, check out its branch locally and replace `tfcbot/acl-skills` with `.` in the install command. Run it from that checkout for review.
+Follow Step 1 in the [end-to-end skill](skills/acl-pitch-ai-video-ads/SKILL.md) to install all six skills, or install just one from the list below. To review this draft before merge, replace `tfcbot/acl-skills` in the command with the absolute path to your local draft checkout. Run it from your test project.
 
-Standalone skills:
+- [Find brands](skills/acl-find-brands/SKILL.md) by product, country and estimated Shopify revenue. Check the selected store’s ads when relevant.
+- [Draft ad concepts and pitches](skills/acl-draft-ad-pitches/SKILL.md) from verified observations, with optional business contact research.
+- [Generate a sample](skills/acl-generate-ad-sample/SKILL.md) from one approved script.
+- [Edit and share](skills/acl-edit-share-ad/SKILL.md) a reviewed version with approved access.
+- [Review and send pitches](skills/acl-review-send-pitches/SKILL.md) to the exact recipients you approve.
 
-- [Find brands](skills/acl-find-brands/SKILL.md) with the AI Creative Lab research library.
-- [Draft ad concepts and pitches](skills/acl-draft-ad-pitches/SKILL.md), with optional Treg contact lookup.
-- [Generate a sample](skills/acl-generate-ad-sample/SKILL.md) in Higgsfield.
-- [Edit and share](skills/acl-edit-share-ad/SKILL.md) with VidJutsu.
-- [Review and send pitches](skills/acl-review-send-pitches/SKILL.md) through Instantly.
+**Quick start** — “Use `acl-pitch-ai-video-ads`. Find up to five US Shopify brands selling running socks with at least $10,000 in estimated monthly revenue. Use one search. Draft a pitch for the strongest match and stop for review.”
 
-Each vendor must be connected and available in your agent. These instructions do not provision access, pay for work, or authorize sending. The research skill requires an available AI Creative Lab research connection; no substitute data is built into the bundle.
+Use your own connected accounts for the stages you run. Search coverage and plan limits can reduce the shortlist. Revenue is estimated. You can also start with a product page and facts you supply. Installation alone never authorizes a charge, render, share link, pitch send or client delivery.

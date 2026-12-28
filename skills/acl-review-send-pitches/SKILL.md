@@ -4,24 +4,26 @@ description: Use when pitch drafts and a share link are ready for review, or to 
 disable-model-invocation: true
 ---
 
-# Review and send a specifically approved outreach batch through Instantly.
+# Review and send an approved pitch batch
 
 ## 1. Install
 
-If this skill is already installed in the current project, skip this step. Otherwise, from the project root, install this skill:
+If this skill is installed in this project, continue to Step 2. Otherwise, install this skill from the project root. For an unmerged draft, replace `tfcbot/acl-skills` with the absolute path to the draft checkout.
 
 ```sh
 npx skills add tfcbot/acl-skills --skill acl-review-send-pitches
 ```
 
-Select the agent you are using if prompted. If you cannot run the command or it needs permission, show the command and wait for the user. Resume only when installation is confirmed; never reinstall on every run.
+Choose the current agent if prompted. If blocked, show the command and wait for permission or confirmation of installation.
 
-## 2. Review and send the batch
+## 2. Check readiness
 
-**Input:** Reviewed drafts, verified recipient addresses, legitimate sending inbox, sample link, intended timing/cadence, and opt-out handling.
+Use the buyer’s connected [Instantly MCP](https://developer.instantly.ai/mcp/introduction). Check the workspace, plan, sending inbox, existing campaign and delivery history before changing anything. Keep credentials out of chat. Report blockers without switching providers. Quote any charge and obtain explicit approval before spending, upgrading or adding an inbox. Stop on unknown cost.
 
-**Vendor:** [Instantly MCP](https://developer.instantly.ai/mcp/introduction). Verify the connected workspace, actual plan capabilities and inbox readiness. Do not silently upgrade, add inboxes, or use another mail provider. Read existing campaign state first; avoid duplicates. Keep the campaign inactive until explicitly authorized. Respect applicable requirements, suppression lists, provider rules and opt-outs; don’t use guessed emails or send to suppressed contacts. Escalate uncertain eligibility rather than sending.
+Keep campaigns inactive during review. Verify each business address, the approved sample link for that brand and the intended audience’s access. Block placeholders, duplicate sends, guessed or suppressed contacts and uncertain eligibility. Respect applicable requirements, provider rules, suppression lists and opt-outs. Keep research notes, estimates, vendor names and raw data out of the message.
 
-Present the exact sender, every recipient, subject, body, sample link, timing, and any follow-up. Default to the first pitch only. Ask for explicit approval of that exact batch and timing; substantial edits require fresh approval. Don’t treat a draft, tool connection, purchase or previous run as send permission.
+## 3. Confirm the exact send
 
-**Output:** For each recipient, report draft, queued, confirmed sent, skipped, or failed based on provider status. Only say sent when confirmed. Check existing state before retrying an uncertain result. Don’t add follow-ups or schedule ongoing campaigns unless separately approved.
+Default to the first pitch only. Present the sender, every recipient, exact subject and body, sample link, timing with time zone, opt-out handling and any proposed follow-up. Wait for explicit approval of that exact batch and schedule. Reconfirm changes. A purchase, connection, draft, link approval or earlier send grants no send permission.
+
+Send only the approved pitches. Require separate approval for follow-ups, ongoing campaigns and client delivery. Report each recipient as draft, queued, confirmed sent, skipped or failed according to provider evidence. If the outcome is uncertain, report it as unconfirmed and reconcile before retrying.
